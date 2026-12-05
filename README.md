@@ -123,11 +123,11 @@ both, or the tool will see every skill twice.
 Claude Code (inside a session; skills are then named `desi-skills:<skill>`):
 
 ```text
-/plugin marketplace add akremin/desi-skills
+/plugin marketplace add desihub/desi-skills
 /plugin install desi-skills@desi-skills
 ```
 
-or from a shell: `claude plugin marketplace add akremin/desi-skills` then
+or from a shell: `claude plugin marketplace add desihub/desi-skills` then
 `claude plugin install desi-skills@desi-skills`. Update with
 `claude plugin marketplace update desi-skills` and
 `claude plugin update desi-skills@desi-skills`.
@@ -135,7 +135,7 @@ or from a shell: `claude plugin marketplace add akremin/desi-skills` then
 Codex:
 
 ```bash
-codex plugin marketplace add akremin/desi-skills
+codex plugin marketplace add desihub/desi-skills
 codex plugin add desi-skills@desi-skills
 codex plugin marketplace upgrade        # later, to pick up new versions
 ```
@@ -143,14 +143,14 @@ codex plugin marketplace upgrade        # later, to pick up new versions
 Antigravity CLI (from a clone of this repository):
 
 ```bash
-git clone https://github.com/akremin/desi-skills.git
+git clone https://github.com/desihub/desi-skills.git
 agy plugin install ./desi-skills
 ```
 
 Gemini CLI (if you still use it; Antigravity CLI replaced it in June 2026):
 
 ```bash
-gemini extensions install https://github.com/akremin/desi-skills
+gemini extensions install https://github.com/desihub/desi-skills
 gemini extensions update desi-skills   # later
 ```
 

@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "description": "Skills for working with DESI (Dark Energy Spectroscopic Instrument) data: releases and data access, redshift catalogs, spectra, targeting, galaxy and quasar samples, large-scale structure, Lyman-alpha, value-added catalogs, and working at NERSC.",
   "author": { "name": "DESI Skills Contributors" },
-  "homepage": "https://github.com/akremin/desi-skills",
-  "repository": "https://github.com/akremin/desi-skills",
+  "homepage": "https://github.com/desihub/desi-skills",
+  "repository": "https://github.com/desihub/desi-skills",
   "license": "MIT",
   "keywords": ["desi", "astronomy", "cosmology", "spectroscopy", "nersc"]
 }
