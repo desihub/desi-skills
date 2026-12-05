@@ -1,0 +1,4 @@
+astropy>=5.0
+matplotlib>=3.5
+numpy>=1.21
+fitsio>=1.2   # preferred for reading FITS columns; astropy is the fallback
